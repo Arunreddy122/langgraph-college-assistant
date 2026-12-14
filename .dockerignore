@@ -1,0 +1,16 @@
+.git/
+.gitignore
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+chroma_db/
+data/
+.streamlit/secrets.toml
+tests/
+.github/
+README.md
